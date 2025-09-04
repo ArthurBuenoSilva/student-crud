@@ -1,0 +1,125 @@
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 1
+Enter the student name: Arthur Bueno
+Enter the student email: arthur.bueno@gec.inatel.br
+Available Courses:
+1. Software Engineering (GES)
+2. Computer Engineering (GEC)
+3. Automation Engineering (GEA)
+4. Biomedical Engineering (GEB)
+5. Production Engineering (GEP)
+Enter the number of the course: 2
+Student Arthur Bueno created successfully.
+
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 1
+Enter the student name: Pedro
+Enter the student email: pedro@ges.inatel.br
+Available Courses:
+1. Software Engineering (GES)
+2. Computer Engineering (GEC)
+3. Automation Engineering (GEA)
+4. Biomedical Engineering (GEB)
+5. Production Engineering (GEP)
+Enter the number of the course: 1
+Student Pedro created successfully.
+
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 1
+Enter the student name: Joao
+Enter the student email: joao@geb.inatel.br
+Available Courses:
+1. Software Engineering (GES)
+2. Computer Engineering (GEC)
+3. Automation Engineering (GEA)
+4. Biomedical Engineering (GEB)
+5. Production Engineering (GEP)
+Enter the number of the course: 4
+Student Joao created successfully.
+
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 2
+ID: GEC-1, Name: Arthur Bueno, Email: arthur.bueno@gec.inatel.br, Course: Computer Engineering
+ID: GES-1, Name: Pedro, Email: pedro@ges.inatel.br, Course: Software Engineering
+ID: GEB-1, Name: Joao, Email: joao@geb.inatel.br, Course: Biomedical Engineering
+
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 3
+Enter the ID of the student to update: GEC-1
+Enter the new name (leave blank to keep the current name): Arthur
+Enter the new email (leave blank to keep the current email): arthur@gea.inatel.br
+Current course: Computer Engineering.
+Do you want to change the course? (y/n): y
+Available Courses:
+1. Software Engineering (GES)
+2. Computer Engineering (GEC)
+3. Automation Engineering (GEA)
+4. Biomedical Engineering (GEB)
+5. Production Engineering (GEP)
+Enter the number of the course: 3
+Student Arthur updated successfully.
+
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 4
+Enter the ID of the student to delete: GES-1
+
+Student Pedro deleted successfully.
+
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 2
+ID: GEC-1, Name: Arthur, Email: arthur@gea.inatel.br, Course: Automation Engineering
+ID: GEB-1, Name: Joao, Email: joao@geb.inatel.br, Course: Biomedical Engineering
+
+--- Student Management System ---
+1. Create a new student
+2. List all students
+3. Update a student's information
+4. Delete a student
+5. Exit
+
+Select an option: 5
+Exiting the program.
+
+Process finished with exit code 0
